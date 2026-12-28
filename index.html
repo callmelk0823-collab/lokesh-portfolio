@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b14" />
+  <meta name="description" content="Lokesh — Cybersecurity student portfolio, projects, skills and learning journey." />
+  <title>Lokesh | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">L<span>.</span></span><span>LOKESH<span class="brand-sub"> / CYBERSECURITY</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a class="nav-contact" href="#contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
+        <p class="hero-kicker">HELLO, WORLD. I'M</p>
+        <h1>LOKESH<span class="name-dot">.</span></h1>
+        <h2>Cybersecurity <span>Student</span></h2>
+        <p class="hero-description">Curious mind. Future security professional. Learning how to understand systems, identify risks and build a safer digital world.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Let's connect</a>
+        </div>
+        <div class="hero-meta"><span><b>01</b> LEARN</span><span><b>02</b> BUILD</span><span><b>03</b> SECURE</span></div>
+      </div>
+
+      <div class="hero-visual" aria-label="Animated 3D-style cybersecurity globe">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="globe">
+          <div class="globe-grid"></div><div class="globe-shine"></div>
+          <div class="globe-core">⌘</div>
+        </div>
+        <div class="float-chip chip-top"><span class="chip-icon">⌁</span> DIGITAL DEFENSE</div>
+        <div class="float-chip chip-bottom"><span class="live-dot"></span> LEARNING MODE: ON</div>
+        <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap content-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / WHO I AM</p><h2>Curiosity is my <span>starting point.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-card glass reveal"><div class="card-index">ABOUT / 001</div><h3>Hey, I'm Lokesh.</h3><p>I'm a college student exploring the world of cybersecurity. I enjoy learning how technology works, practising programming and understanding how digital systems can be protected.</p><p>My current focus is building strong foundations in Python, networking and cybersecurity concepts through ethical, legal practice labs.</p><div class="about-tags"><span>Cybersecurity</span><span>Python</span><span>Problem solving</span></div></div>
+        <div class="focus-card reveal"><div class="focus-orb">◎</div><p class="eyebrow">CURRENT FOCUS</p><h3>Learn. Practise.<br>Improve.</h3><p>Building practical skills one concept at a time.</p><div class="focus-line"><span></span></div><small>MY LEARNING JOURNEY</small></div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I'm <span>developing.</span></h2><p class="section-note">A growing toolkit — I believe in showing what I'm learning honestly.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal"><div class="skill-symbol">Py</div><h3>Python</h3><p>Programming fundamentals</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-symbol">⌘</div><h3>Cybersecurity</h3><p>Security concepts & ethics</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-symbol">{} </div><h3>HTML & CSS</h3><p>Web structure and styling</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-symbol">JS</div><h3>JavaScript</h3><p>Interactive web experiences</p><span class="skill-level">LEARNING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-symbol">↔</div><h3>Networking</h3><p>Core networking concepts</p><span class="skill-level">EXPLORING</span></article>
+        <article class="skill-card glass reveal"><div class="skill-symbol">▣</div><h3>Linux</h3><p>Command-line foundations</p><span class="skill-level">EXPLORING</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Learning through <span>building.</span></h2><p class="section-note">Replace these sample cards with your own completed projects as you build them.</p></div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal"><div class="project-top"><span>PROJECT / 01</span><span class="project-icon">⌘</span></div><div class="project-art art-one"><span>01</span><i></i></div><h3>Personal Portfolio</h3><p>A responsive portfolio website built using HTML, CSS and JavaScript with animated visual elements.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-status">● STARTER PROJECT</span></article>
+        <article class="project-card glass reveal"><div class="project-top"><span>PROJECT / 02</span><span class="project-icon">⌁</span></div><div class="project-art art-two"><span>02</span><i></i></div><h3>Python Security Notes</h3><p>A learning notebook documenting Python basics and safe cybersecurity concepts with small examples.</p><div class="project-tags"><span>Python</span><span>Documentation</span></div><span class="project-status">○ ADD YOUR REPOSITORY</span></article>
+        <article class="project-card glass reveal"><div class="project-top"><span>PROJECT / 03</span><span class="project-icon">◇</span></div><div class="project-art art-three"><span>03</span><i></i></div><h3>Network Concepts Guide</h3><p>A beginner-friendly reference covering IP addresses, DNS, HTTP and basic network security ideas.</p><div class="project-tags"><span>Networking</span><span>Research</span></div><span class="project-status">○ ADD YOUR REPOSITORY</span></article>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section" id="certificates">
+      <div class="section-heading reveal"><p class="eyebrow">04 / MILESTONES</p><h2>Progress worth <span>remembering.</span></h2></div>
+      <div class="certificate-panel glass reveal"><div class="certificate-icon">✳</div><div><h3>Certificates & achievements</h3><p>Your certificates will appear here. Add the course name, issuing organisation and completion date when you earn them.</p><span class="skill-level">YOUR NEXT MILESTONE STARTS HERE</span></div><div class="certificate-number">04</div></div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contact">
+      <div class="contact-panel reveal"><p class="eyebrow">05 / GET IN TOUCH</p><h2>Let's build a <span>safer digital future.</span></h2><p>Have a project idea, learning resource or opportunity to share? Feel free to reach out.</p><a class="button button-primary" href="mailto:your-email@example.com">Email me ↗</a><p class="email-hint">Remember to replace the sample email address in index.html.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">L<span>.</span></span><span>LOKESH</span></a><span>DESIGNED & BUILT WITH CURIOSITY.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
